@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.4.25](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Flerna2codecov%400.4.24...%40donmahallem%2Flerna2codecov%400.4.25) (2026-11-30)
+
+### Bug Fixes
+
+- **deps:** update dependency commander to ~15.1.0 ([#4166](https://github.com/donmahallem/js-libs/issues/4166)) ([9f4b3b6](https://github.com/donmahallem/js-libs/commit/9f4b3b6c62b5420eb27ef37155218619201f2f6c))
+
 ## [0.4.24](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Flerna2codecov%400.4.23...%40donmahallem%2Flerna2codecov%400.4.24) (2026-10-26)
 
 **Note:** Version bump only for package @donmahallem/lerna2codecov
