@@ -3,7 +3,7 @@
  * Source https://donmahallem.github.io/js-libs/
  */
 
-export { IConfig } from './config.js';
-export { ISharpConfig } from './handle-config.js';
-export { SharpHandler } from './handle-method.js';
+export type { IConfig } from './config.js';
+export type { ISharpConfig } from './handle-config.js';
+export type { SharpHandler } from './handle-method.js';
 export { gulpSharp } from './plugin.js';
