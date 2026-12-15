@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.6.84](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Frxjs-zone%400.6.83...%40donmahallem%2Frxjs-zone%400.6.84) (2026-12-15)
+
+**Note:** Version bump only for package @donmahallem/rxjs-zone
+
 ## [0.6.83](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Frxjs-zone%400.6.82...%40donmahallem%2Frxjs-zone%400.6.83) (2026-11-19)
 
 **Note:** Version bump only for package @donmahallem/rxjs-zone
