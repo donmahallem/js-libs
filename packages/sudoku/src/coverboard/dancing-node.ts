@@ -3,8 +3,6 @@
  * Source https://donmahallem.github.io/js-libs/
  */
 
-// tslint:disable:max-classes-per-file
-
 export class DancingNode {
     public left: DancingNode;
     public right: DancingNode;

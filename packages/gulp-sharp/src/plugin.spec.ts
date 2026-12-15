@@ -59,9 +59,7 @@ describe('plugin', function (): void {
                         sharp(file.contents as Buffer)
                             .metadata()
                             .then((meta: Metadata): void => {
-                                // tslint:disable-next-line:no-unused-expression
                                 expect(Vinyl.isVinyl(file)).to.be.true;
-                                // tslint:disable-next-line:no-unused-expression
                                 expect(file.isBuffer()).to.be.true;
                                 expect(meta.format).to.equal('png');
                                 expect(meta.width).to.equal(expectedWidth, `Image should be ${expectedWidth} pixel wide`);
@@ -89,9 +87,7 @@ describe('plugin', function (): void {
                         sharp(file.contents as Buffer)
                             .metadata()
                             .then((meta: Metadata): void => {
-                                // tslint:disable-next-line:no-unused-expression
                                 expect(Vinyl.isVinyl(file)).to.be.true;
-                                // tslint:disable-next-line:no-unused-expression
                                 expect(file.isBuffer()).to.be.true;
                                 expect(meta.format).to.equal('png');
                                 expect(meta.width).to.equal(expectedWidth, `Image should be ${expectedWidth} pixel wide`);
@@ -121,9 +117,7 @@ describe('plugin', function (): void {
                     sharp(file.contents as Buffer)
                         .metadata()
                         .then((meta: Metadata): void => {
-                            // tslint:disable-next-line:no-unused-expression
                             expect(Vinyl.isVinyl(file)).to.be.true;
-                            // tslint:disable-next-line:no-unused-expression
                             expect(file.isBuffer()).to.be.true;
                             expect(file.basename).to.equal(`anywhere_${expectedWidth}w_${expectedHeight}h.png`);
                             expect(meta.format).to.equal('png');
@@ -140,7 +134,6 @@ describe('plugin', function (): void {
 
         it('should skip empty files', function (done: Mocha.Done): void {
             const testFile: Vinyl.NullFile = new Vinyl({
-                // tslint:disable-next-line:no-null-keyword
                 contents: null,
             });
             const testInstance: Transform = gulpSharp({ transform: { resize: { fit: 'cover', width: 512 } } });
@@ -192,9 +185,7 @@ describe('plugin', function (): void {
                 sharp(file.contents as Buffer)
                     .metadata()
                     .then((meta: Metadata): void => {
-                        // tslint:disable-next-line:no-unused-expression
                         expect(Vinyl.isVinyl(file)).to.be.true;
-                        // tslint:disable-next-line:no-unused-expression
                         expect(file.isBuffer()).to.be.true;
                         expect(file.basename).to.equal(`anywhere_${expectedWidth}w_${expectedHeight}h.png`);
                         expect(meta.format).to.equal('png');

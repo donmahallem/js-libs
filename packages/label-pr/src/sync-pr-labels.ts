@@ -30,7 +30,6 @@ export const syncPRLabels = async (octokit: Octokit, opts: IOpts, packageLabel: 
             return lab.name;
         })
         .filter((label: string | undefined): boolean => {
-            // tslint:disable-next-line:triple-equals
             return label != undefined;
         }) as string[];
     const diff: ILabelDiff = calculateLabelDiff(expectedLabels, prLabelNames);

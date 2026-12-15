@@ -11,7 +11,6 @@ interface INccResult {
 /**
  * This is required because of ncc's weird export behavior and rollup doesn't recognize the default export
  */
-// tslint:disable-next-line:no-var-requires
 // @ts-expect-error -- @vercel/ncc does not ship TypeScript declarations.
 import nccImport from '@vercel/ncc';
 import { basename, dirname, extname, join, resolve } from 'path';
@@ -28,7 +27,6 @@ const ncc = nccImport as (entry: string, options?: IPluginConfig) => Promise<INc
  * @param cfg ncc config object
  */
 export const gulpNcc = (cfg?: IPluginConfig): Transform => {
-    // tslint:disable-next-line:triple-equals
     return through.obj(function (
         this: Transform,
         file: VinylFile,
