@@ -4,4 +4,4 @@
  */
 
 export { syncFiles } from './sync-files.js';
-export { IConfig, IInputFile } from './types.js';
+export type { IConfig, IInputFile } from './types.js';

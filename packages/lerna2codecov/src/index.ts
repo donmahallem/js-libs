@@ -4,4 +4,4 @@
  */
 
 export * from './codecov-config.js';
-export { IUpdateOptions, updateConfig } from './update-config.js';
+export { type IUpdateOptions, updateConfig } from './update-config.js';

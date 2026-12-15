@@ -1,5 +1,5 @@
 {
-    "loader": "ts-node/esm",
+    "node-option": ["import=tsx"],
     "spec": "src/**/*.spec.ts",
     "allow-uncaught": false,
     "async-only": false,

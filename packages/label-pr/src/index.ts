@@ -3,4 +3,4 @@
  * Source https://donmahallem.github.io/js-libs/
  */
 
-export { syncPRLabels, IOpts } from './sync-pr-labels.js';
+export { syncPRLabels, type IOpts } from './sync-pr-labels.js';
