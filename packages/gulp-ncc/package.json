@@ -57,7 +57,7 @@
     "devDependencies": {
         "@types/gulp": "4.0.18",
         "@types/through2": "5.0.0",
-        "@vercel/ncc": "0.45.0"
+        "@vercel/ncc": "0.45.1"
     },
     "peerDependencies": {
         "@vercel/ncc": "^0.45.0"
