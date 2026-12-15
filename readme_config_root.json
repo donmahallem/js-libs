@@ -23,11 +23,6 @@
             "img": "https://img.shields.io/github/license/donmahallem/js-libs"
         },
         {
-            "alt": "David",
-            "url": "https://github.com/donmahallem/js-libs",
-            "img": "https://img.shields.io/david/dev/donmahallem/js-libs"
-        },
-        {
             "alt": "GitHub contributors",
             "url": "https://github.com/donmahallem/js-libs/graphs/contributors",
             "img": "https://img.shields.io/github/contributors-anon/donmahallem/js-libs"

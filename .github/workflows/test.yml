@@ -25,6 +25,8 @@ jobs:
                   npm ci --foreground-scripts
             - name: Run Build
               run: npx lerna run build
+            - name: Run Typecheck
+              run: npm run typecheck
             - name: Archive production artifacts
               uses: actions/upload-artifact@v7.0.2
               with:
@@ -61,17 +63,11 @@ jobs:
                   path: ./packages
             - name: Run Test
               run: npx lerna run test:coverage
-            - name: Retrieve Codecov Flag Name
-              id: 'flagname'
-              run: |
-                  FLAGNAME=$(echo "${{ matrix.package.name }}" | sed -n -e 's/^.*\///p')
-                  echo "::set-output name=flagname::${FLAGNAME}"
             - name: Upload coverage to Codecov Monorepo
               uses: codecov/codecov-action@v7.1.1
               with:
                   token: ${{ secrets.CODECOV_TOKEN }}
-                  flags: unit #${{ steps.flagname.outputs.flagname }}
-                  directory: ${{ matrix.package.location }}
+                  flags: unit
                   name: Test
                   fail_ci_if_error: false
                   verbose: false
@@ -103,8 +99,6 @@ jobs:
               with:
                   name: build-${{matrix.os}}-${{matrix.node}}
                   path: ./packages
-            - name: Lint ALL Packages
-              run: npx lerna run lint
             - name: Lint ALL Packages
               run: npx lerna run lint
             #- name: Lint ALL Packages

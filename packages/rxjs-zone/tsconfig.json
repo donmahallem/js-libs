@@ -3,11 +3,7 @@
     "compilerOptions": {
         "outDir": "./dist",
         "rootDir": "./src",
-        "lib": ["DOM", "ES2020"],
-        "target": "ES2018",
-        "module": "ES2020",
-        "moduleResolution": "Bundler",
-        "esModuleInterop": true
+        "lib": ["DOM", "ES2022"]
     },
     "include": ["./src"],
     "exclude": ["node_modules"]
