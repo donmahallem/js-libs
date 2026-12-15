@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.6.2](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Ftslint-config%400.6.1...%40donmahallem%2Ftslint-config%400.6.2) (2026-12-15)
+
+**Note:** Version bump only for package @donmahallem/tslint-config
+
 ## [0.6.1](https://github.com/donmahallem/js-libs/compare/@donmahallem/tslint-config@0.6.0...@donmahallem/tslint-config@0.6.1) (2026-01-17)
 
 **Note:** Version bump only for package @donmahallem/tslint-config
