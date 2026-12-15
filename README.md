@@ -7,7 +7,6 @@
 <a href="https://codecov.io/gh/donmahallem/js-libs/branch/master"><img alt="codecov" src="https://codecov.io/gh/donmahallem/js-libs/branch/master/graph/badge.svg" height="20"/></a>
 <a href="https://github.com/donmahallem/js-libs/releases"><img alt="GitHub release (latest SemVer)" src="https://img.shields.io/github/v/release/donmahallem/js-libs?sort=semver" height="20"/></a>
 <a href="https://github.com/donmahallem/js-libs/blob/master/LICENSE"><img alt="GitHub license" src="https://img.shields.io/github/license/donmahallem/js-libs" height="20"/></a>
-<a href="https://github.com/donmahallem/js-libs"><img alt="David" src="https://img.shields.io/david/dev/donmahallem/js-libs" height="20"/></a>
 <a href="https://github.com/donmahallem/js-libs/graphs/contributors"><img alt="GitHub contributors" src="https://img.shields.io/github/contributors-anon/donmahallem/js-libs" height="20"/></a>
 	</p>
 
