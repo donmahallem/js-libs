@@ -1,11 +1,12 @@
 {
     "compilerOptions": {
         "target": "ES2022",
-        "module": "ESNext",
+        "module": "NodeNext",
         "sourceMap": true,
         "esModuleInterop": true,
         "declaration": true,
-        "moduleResolution": "bundler",
+        "isolatedModules": true,
+        "moduleResolution": "NodeNext",
         "strictNullChecks": true,
         "noUnusedLocals": true,
         "skipLibCheck": true,
@@ -17,11 +18,7 @@
             "ES2022"
         ]
     },
-    "typeAcquisition": {
-        "enable": true
-    },
     "exclude": [
         "node_modules"
-    ],
-    "baseUrl": "./src"
+    ]
 }

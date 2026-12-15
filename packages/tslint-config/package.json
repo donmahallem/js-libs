@@ -5,7 +5,7 @@
     "private": false,
     "main": "./tslint.json",
     "keywords": [
-        "renovate"
+        "tslint"
     ],
     "typedocMain": "ignorePackage",
     "scripts": {

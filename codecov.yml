@@ -3,36 +3,33 @@ comment:
 coverage:
   status:
     project:
-      turbo:
-        paths:
-          - packages/turbo/src/**/*
-      turbo-rxjs:
-        paths:
-          - packages/turbo-rxjs/src/**/*
-      turbo-pb:
-        paths:
-          - packages/turbo-pb/src/**/*
       gulp-ncc:
         paths:
           - packages/gulp-ncc/src/**/*
-      label-pr:
+      gulp-sharp:
         paths:
-          - packages/label-pr/src/**/*
-      label-gh:
-        paths:
-          - packages/label-gh/src/**/*
-      turbo-validate-request:
-        paths:
-          - packages/turbo-validate-request/src/**/*
-      turbo-validate-request:
-        paths:
-          - packages/turbo-validate-request/src/**/*
+          - packages/gulp-sharp/src/**/*
       ico:
         paths:
           - packages/ico/src/**/*
+      label-gh:
+        paths:
+          - packages/label-gh/src/**/*
+      label-pr:
+        paths:
+          - packages/label-pr/src/**/*
       lerna2codecov:
         paths:
           - packages/lerna2codecov/src/**/*
+      rxjs-zone:
+        paths:
+          - packages/rxjs-zone/src/**/*
+      sudoku:
+        paths:
+          - packages/sudoku/src/**/*
+      sync-gist:
+        paths:
+          - packages/sync-gist/src/**/*
 flags:
   unit:
     paths:

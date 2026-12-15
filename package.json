@@ -28,6 +28,7 @@
     },
     "scripts": {
         "build": "lerna run build",
+        "typecheck": "lerna run typecheck",
         "prebuild:readme": "node ./scripts/extract_packages.js",
         "postbuild:readme": "node ./scripts/extract_packages.js clear",
         "build:readme": "npx @appnest/readme generate --input readme_blueprint.md --config readme_config_root.json && lerna run build:readme",

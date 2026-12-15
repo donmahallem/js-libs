@@ -18,7 +18,7 @@ import PluginError from 'plugin-error';
 import { Transform } from 'stream';
 import through, { type ClassicTransformFn } from 'through2';
 import VinylFile from 'vinyl';
-import { IPluginConfig } from './config';
+import type { IPluginConfig } from './config.js';
 const PLUGIN_NAME: string = '__BUILD_PACKAGE_NAME__';
 const ncc = nccImport as (entry: string, options?: IPluginConfig) => Promise<INccResult>;
 

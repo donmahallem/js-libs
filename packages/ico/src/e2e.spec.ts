@@ -7,8 +7,8 @@ import { expect } from 'chai';
 import { readFileSync } from 'node:fs';
 import 'mocha';
 import { join } from 'node:path';
-import { generateIco, InputEntry, IIcoDataInput } from './create-ico.js';
-import { IIconDirEntry, IIcoData } from './dir-entry/';
+import { generateIco, type InputEntry, type IIcoDataInput } from './create-ico.js';
+import type { IIconDirEntry, IIcoData } from './dir-entry/index.js';
 import { parseIco } from './parse-ico.js';
 import { Type } from './type.js';
 

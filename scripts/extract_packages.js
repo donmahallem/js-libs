@@ -1,43 +1,55 @@
-const lernaProject = require('@lerna/project');
+const fs = require('node:fs');
+const path = require('node:path');
 
-const packages = lernaProject.Project.getPackagesSync('./');
-
+const packagesDir = path.resolve(__dirname, '../packages');
 const tempFileName = './temp_readme_config.json';
+
 function createTempFile() {
     function createVersionLabel(packageName) {
         const encodedName = encodeURIComponent(packageName);
-        return `<a href="https://badge.fury.io/js/${encodedName}"><img alt="npm version" `
-            + `src="https://badge.fury.io/js/${encodedName}.svg" height="20"/></a>`;
+        return (
+            `<a href="https://badge.fury.io/js/${encodedName}"><img alt="npm version" ` +
+            `src="https://badge.fury.io/js/${encodedName}.svg" height="20"/></a>`
+        );
     }
-    const path = require('path');
-    const dataArray = [['Name', 'Description', 'Version']]
-        .concat(packages
-            .map((package) => {
-                const relativePath = package.get('homepage') ?
-                    package.get('homepage') :
-                    `https://github.com/manniwatch/manniwatch/tree/master/${path.relative(package.rootPath, package.location)}`;
-                const name = package.get('name');
-                const description = package.get('description');
-                const version = package.get('version');
-                return [
-                    `[${name}](${relativePath})`,
-                    description ? description : ' - ',
-                    version ? createVersionLabel(name) : ' - ',
-                ];
-            }));
 
-    const fs = require('fs');
+    const entries = fs.readdirSync(packagesDir, { withFileTypes: true });
+    const packages = entries
+        .filter((entry) => entry.isDirectory() && fs.existsSync(path.join(packagesDir, entry.name, 'package.json')))
+        .sort((a, b) => a.name.localeCompare(b.name))
+        .map((entry) => {
+            const pkgPath = path.join(packagesDir, entry.name, 'package.json');
+            return {
+                dirName: entry.name,
+                pkg: JSON.parse(fs.readFileSync(pkgPath, 'utf8')),
+            };
+        });
+
+    const dataArray = [['Name', 'Description', 'Version']].concat(
+        packages.map(({ dirName, pkg }) => {
+            const relativePath = pkg.homepage
+                ? pkg.homepage
+                : `https://github.com/donmahallem/js-libs/tree/master/packages/${dirName}`;
+            const name = pkg.name;
+            const description = pkg.description;
+            const version = pkg.version;
+            return [
+                `[${name}](${relativePath})`,
+                description ? description : ' - ',
+                version ? createVersionLabel(name) : ' - ',
+            ];
+        })
+    );
 
     fs.writeFileSync(tempFileName, JSON.stringify({ toc_data: dataArray }));
-    console.log(`Created config for ${dataArray.length} Packages`)
+    console.log(`Created config for ${dataArray.length} Packages`);
 }
 
 function deleteTempFile() {
-    const fs = require('fs');
-
     fs.unlinkSync(tempFileName);
-    console.log(`Deleted temp file`);
+    console.log('Deleted temp file');
 }
+
 if (process.argv[2] === 'clear') {
     deleteTempFile();
 } else {

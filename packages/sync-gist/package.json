@@ -7,8 +7,8 @@
     "private": false,
     "type": "module",
     "exports": {
-        "import": "./dist/esm/index.js",
-        "types": "./dist/esm/index.d.ts"
+        "types": "./dist/esm/index.d.ts",
+        "import": "./dist/esm/index.js"
     },
     "keywords": [
         "octokit",
@@ -17,7 +17,8 @@
     ],
     "typedocMain": "./src/index.ts",
     "scripts": {
-        "build": "tsc -p tsconfig.json",
+        "build": "tsc -p tsconfig.lib.json",
+        "typecheck": "tsc -p tsconfig.json --noEmit",
         "build:readme": "npx @appnest/readme generate --input ../package_readme_blueprint.md --config readme_config.json",
         "test": "mocha --config ../../.mocharc.json",
         "test:coverage": "c8 --config ../../.c8rc.json npm run test",
