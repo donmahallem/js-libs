@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.4.17](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Fgulp-ncc%402.4.16...%40donmahallem%2Fgulp-ncc%402.4.17) (2026-12-15)
+
+**Note:** Version bump only for package @donmahallem/gulp-ncc
+
 ## [2.4.16](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Fgulp-ncc%402.4.15...%40donmahallem%2Fgulp-ncc%402.4.16) (2026-12-15)
 
 **Note:** Version bump only for package @donmahallem/gulp-ncc

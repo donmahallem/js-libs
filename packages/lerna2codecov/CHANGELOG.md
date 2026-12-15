@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.4.29](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Flerna2codecov%400.4.28...%40donmahallem%2Flerna2codecov%400.4.29) (2026-12-15)
+
+**Note:** Version bump only for package @donmahallem/lerna2codecov
+
 ## [0.4.28](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Flerna2codecov%400.4.27...%40donmahallem%2Flerna2codecov%400.4.28) (2026-12-15)
 
 **Note:** Version bump only for package @donmahallem/lerna2codecov
