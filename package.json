@@ -23,8 +23,42 @@
         "sinon": "22.1.0",
         "tslib": "2.9.1",
         "tsx": "4.23.16",
-        "typedoc": "0.28.20",
-        "typescript": "6.0.3"
+        "typescript": "7.0.2"
+    },
+    "overrides": {
+        "@donmahallem/eslint-config": {
+            "typescript": "6.0.3"
+        },
+        "typescript-eslint": {
+            "typescript": "6.0.3"
+        },
+        "@typescript-eslint/eslint-plugin": {
+            "typescript": "6.0.3"
+        },
+        "@typescript-eslint/parser": {
+            "typescript": "6.0.3"
+        },
+        "@typescript-eslint/project-service": {
+            "typescript": "6.0.3"
+        },
+        "@typescript-eslint/tsconfig-utils": {
+            "typescript": "6.0.3"
+        },
+        "@typescript-eslint/type-utils": {
+            "typescript": "6.0.3"
+        },
+        "@typescript-eslint/typescript-estree": {
+            "typescript": "6.0.3"
+        },
+        "@typescript-eslint/utils": {
+            "typescript": "6.0.3"
+        },
+        "ts-api-utils": {
+            "typescript": "6.0.3"
+        },
+        "nx": {
+            "typescript": "$typescript"
+        }
     },
     "scripts": {
         "build": "lerna run build",
@@ -36,7 +70,6 @@
         "test:coverage": "lerna run test:coverage",
         "coverage:merge": "node ./scripts/merge_coverage.js",
         "lint": "lerna run lint",
-        "docs": "typedoc --entryPointStrategy packages --out ./docs .",
         "lint:fix": "lerna run lint:fix",
         "version": "npx @donmahallem/lerna-fixer lockfile fixversion && npm run build:readme && git add README.md",
         "changelog": "node ./scripts/create_changelog.js",
