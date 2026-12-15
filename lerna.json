@@ -15,12 +15,9 @@
         "ignored-file",
         "**/*.md",
         "**/*.spec.ts",
-        "**/tslint.json",
         "**/tsconfig.json",
         "*.md",
-        "tslint.json",
-        "tsconfig.json",
-        "**/rollup.config.js"
+        "tsconfig.json"
     ],
     "useNx": false
 }
