@@ -44,9 +44,11 @@
     "renovate-config": {
         "default": {
             "automerge": true,
-            "dependencyDashboard": true,
+            "dependencyDashboard": {
+                "enabled": true
+            },
             "extends": [
-                "config:base",
+                "config:recommended",
                 ":prHourlyLimit4"
             ],
             "lockFileMaintenance": {
@@ -62,45 +64,43 @@
             "packageRules": [
                 {
                     "groupName": "@donmahallem/turbo packages",
-                    "matchPackagePatterns": [
-                        "^@donmahallem/turbo"
+                    "matchPackageNames": [
+                        "/^@donmahallem/turbo/"
                     ]
                 },
                 {
                     "groupName": "@typescript-eslint monorepo  {{currentVersion}}",
-                    "matchPackagePatterns": [
-                        "^@typescript-eslint/"
+                    "matchPackageNames": [
+                        "/^@typescript-eslint//"
                     ]
                 },
                 {
                     "groupName": "rollup packages",
-                    "matchPackagePatterns": [
-                        "^@donmahallem/rollup-config$",
-                        "^@rollup/plugin",
-                        "^rollup$"
-                    ],
-                    "matchPackagePrefixes": [
-                        "@rollup/",
-                        "@donmahallem/rollup-config"
+                    "matchPackageNames": [
+                        "/^@donmahallem/rollup-config$/",
+                        "/^@rollup/plugin/",
+                        "/^rollup$/",
+                        "@rollup/{/,}**",
+                        "@donmahallem/rollup-config{/,}**"
                     ]
                 },
                 {
                     "groupName": "manniwatch monorepo {{currentVersion}}",
-                    "matchPackagePatterns": [
-                        "^@manniwatch/"
+                    "matchPackageNames": [
+                        "/^@manniwatch//"
                     ]
                 },
                 {
                     "groupName": "nrwl monorepo {{currentVersion}}",
-                    "matchPackagePatterns": [
-                        "^@nrwl/",
-                        "nx"
+                    "matchPackageNames": [
+                        "/^@nrwl//",
+                        "/nx/"
                     ]
                 },
                 {
                     "groupName": "octokit monorepo {{currentVersion}}",
-                    "matchPackagePatterns": [
-                        "^@octokit/"
+                    "matchPackageNames": [
+                        "/^@octokit//"
                     ]
                 },
                 {
@@ -109,9 +109,9 @@
                         "ajv",
                         "ajv-formats"
                     ],
-                    "matchSourceUrlPrefixes": [
-                        "https://github.com/ajv-validator",
-                        "git+https://github.com/ajv-validator"
+                    "matchSourceUrls": [
+                        "https://github.com/ajv-validator{/,}**",
+                        "git+https://github.com/ajv-validator{/,}**"
                     ]
                 },
                 {

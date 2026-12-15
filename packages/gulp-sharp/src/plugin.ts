@@ -22,7 +22,6 @@ const PLUGIN_NAME = '__BUILD_PACKAGE_NAME__';
  * @param cfg sharp config to be used
  */
 export const gulpSharp = (cfg: IConfig): Transform => {
-    // tslint:disable-next-line:triple-equals
     if (cfg == undefined || cfg.transform == undefined) {
         throw new Error('transform must be provided via config');
     }

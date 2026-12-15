@@ -40,7 +40,6 @@ export class DLX {
                     const col: ColumnNode = columnNodes[j];
                     const newNode: DancingNode = new DancingNode(col);
 
-                    // tslint:disable-next-line:triple-equals
                     if (prev == undefined) {
                         prev = newNode;
                     }
@@ -59,7 +58,6 @@ export class DLX {
 
     private selectColumnNodeHeuristic(): ColumnNode {
         let min: number = Number.MAX_VALUE;
-        // tslint:disable-next-line:no-unnecessary-initializer
         let ret: ColumnNode = this.header.right as ColumnNode;
         for (let c: ColumnNode = this.header.right as ColumnNode; c !== this.header; c = c.right as ColumnNode) {
             if (c.size < min) {
