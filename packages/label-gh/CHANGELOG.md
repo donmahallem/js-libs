@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.9.27](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Flabel-gh%400.9.26...%40donmahallem%2Flabel-gh%400.9.27) (2026-12-15)
+
+**Note:** Version bump only for package @donmahallem/label-gh
+
 ## [0.9.26](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Flabel-gh%400.9.25...%40donmahallem%2Flabel-gh%400.9.26) (2026-10-26)
 
 **Note:** Version bump only for package @donmahallem/label-gh
