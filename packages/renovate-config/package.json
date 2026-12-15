@@ -1,6 +1,6 @@
 {
     "name": "@donmahallem/renovate-config",
-    "version": "0.15.67",
+    "version": "0.15.68",
     "description": "General renovate config",
     "private": false,
     "keywords": [

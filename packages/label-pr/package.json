@@ -1,6 +1,6 @@
 {
     "name": "@donmahallem/label-pr",
-    "version": "0.6.32",
+    "version": "0.6.33",
     "description": "Helpers for working with github issue labels",
     "main": "./dist/index.js",
     "types": "./dist/index.d.ts",
@@ -67,7 +67,7 @@
         "esmock": "3.0.0"
     },
     "dependencies": {
-        "@donmahallem/label-gh": "^0.9.30"
+        "@donmahallem/label-gh": "^0.9.31"
     },
     "gitHead": "32bbb1804de7cfdeff74105981e5aed94b937652"
 }

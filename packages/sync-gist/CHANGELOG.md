@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.6.31](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Fsync-gist%400.6.29...%40donmahallem%2Fsync-gist%400.6.31) (2026-12-15)
+
+**Note:** Version bump only for package @donmahallem/sync-gist
+
 ## [0.6.30](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Fsync-gist%400.6.29...%40donmahallem%2Fsync-gist%400.6.30) (2026-12-15)
 
 **Note:** Version bump only for package @donmahallem/sync-gist
