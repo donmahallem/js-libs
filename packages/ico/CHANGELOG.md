@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.4.6](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Fico%402.4.5...%40donmahallem%2Fico%402.4.6) (2026-12-15)
+
+**Note:** Version bump only for package @donmahallem/ico
+
 ## [2.4.5](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Fico%402.4.4...%40donmahallem%2Fico%402.4.5) (2026-12-15)
 
 **Note:** Version bump only for package @donmahallem/ico
