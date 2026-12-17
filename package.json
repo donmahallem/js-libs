@@ -11,7 +11,7 @@
         "@types/sinon": "22.0.2",
         "c8": "12.0.0",
         "chai": "6.3.0",
-        "commitizen": "4.3.2",
+        "commitizen": "5.1.0",
         "conventional-changelog-angular": "9.4.1",
         "conventional-changelog-cli": "5.0.0",
         "cz-conventional-changelog": "3.3.0",
