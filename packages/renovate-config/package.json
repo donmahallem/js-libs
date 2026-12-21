@@ -39,7 +39,7 @@
         "access": "public"
     },
     "devDependencies": {
-        "renovate": "45.38.0"
+        "renovate": "45.44.5"
     },
     "renovate-config": {
         "default": {
