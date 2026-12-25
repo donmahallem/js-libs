@@ -23,38 +23,38 @@
         "sinon": "22.1.0",
         "tslib": "2.9.1",
         "tsx": "4.23.16",
-        "typescript": "7.0.2"
+        "typescript": "7.1.2"
     },
     "overrides": {
         "@donmahallem/eslint-config": {
-            "typescript": "6.0.3"
+            "typescript": "7.1.2"
         },
         "typescript-eslint": {
-            "typescript": "6.0.3"
+            "typescript": "7.1.2"
         },
         "@typescript-eslint/eslint-plugin": {
-            "typescript": "6.0.3"
+            "typescript": "7.1.2"
         },
         "@typescript-eslint/parser": {
-            "typescript": "6.0.3"
+            "typescript": "7.1.2"
         },
         "@typescript-eslint/project-service": {
-            "typescript": "6.0.3"
+            "typescript": "7.1.2"
         },
         "@typescript-eslint/tsconfig-utils": {
-            "typescript": "6.0.3"
+            "typescript": "7.1.2"
         },
         "@typescript-eslint/type-utils": {
-            "typescript": "6.0.3"
+            "typescript": "7.1.2"
         },
         "@typescript-eslint/typescript-estree": {
-            "typescript": "6.0.3"
+            "typescript": "7.1.2"
         },
         "@typescript-eslint/utils": {
-            "typescript": "6.0.3"
+            "typescript": "7.1.2"
         },
         "ts-api-utils": {
-            "typescript": "6.0.3"
+            "typescript": "7.1.2"
         },
         "nx": {
             "typescript": "$typescript"
