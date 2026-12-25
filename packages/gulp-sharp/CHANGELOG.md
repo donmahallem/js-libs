@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.5.23](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Fgulp-sharp%402.5.22...%40donmahallem%2Fgulp-sharp%402.5.23) (2026-12-25)
+
+### Bug Fixes
+
+- **deps:** update dependency through2 to v5.0.15 ([#4241](https://github.com/donmahallem/js-libs/issues/4241)) ([1af69b2](https://github.com/donmahallem/js-libs/commit/1af69b25e167d790047cac3695bdceee0007104a))
+
 ## [2.5.22](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Fgulp-sharp%402.5.21...%40donmahallem%2Fgulp-sharp%402.5.22) (2026-12-16)
 
 ### Bug Fixes

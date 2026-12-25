@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.4.20](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Fgulp-ncc%402.4.19...%40donmahallem%2Fgulp-ncc%402.4.20) (2026-12-25)
+
+### Bug Fixes
+
+- **deps:** update dependency through2 to v5.0.15 ([#4241](https://github.com/donmahallem/js-libs/issues/4241)) ([1af69b2](https://github.com/donmahallem/js-libs/commit/1af69b25e167d790047cac3695bdceee0007104a))
+
 ## [2.4.19](https://github.com/donmahallem/js-libs/compare/%40donmahallem%2Fgulp-ncc%402.4.18...%40donmahallem%2Fgulp-ncc%402.4.19) (2026-12-16)
 
 ### Bug Fixes
