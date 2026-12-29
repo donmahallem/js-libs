@@ -22,7 +22,7 @@
         "prettier": "3.10.3",
         "sinon": "22.1.0",
         "tslib": "2.9.1",
-        "tsx": "4.23.16",
+        "tsx": "4.23.18",
         "typescript": "7.0.2"
     },
     "overrides": {
